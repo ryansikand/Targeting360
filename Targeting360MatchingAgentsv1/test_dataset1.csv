@@ -1,0 +1,12 @@
+person_name,vessel_id,vessel_name,port,date_observed,status
+John Smith,V001,Sea Breeze,New York,2024-01-15,Active
+Jane Doe,V002,Ocean Star,Boston,2024-01-20,Active
+Bob Johnson,V003,Wind Runner,Miami,2024-02-01,Inactive
+Alice Williams,V004,Blue Horizon,Seattle,2024-02-10,Active
+Charlie Brown,V005,Storm Chaser,Los Angeles,2024-02-15,Active
+John Smith,V001,Sea Breeze,New York,2024-01-16,Active
+Frank Miller,V006,Thunder Bay,San Francisco,2024-03-01,Active
+
+
+
+

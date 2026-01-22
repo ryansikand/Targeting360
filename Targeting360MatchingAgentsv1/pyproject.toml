@@ -1,0 +1,12 @@
+[project]
+name = "targeting360matchingagentsv1"
+version = "0.1.1"
+description = "Vessel and Person Data Matching Agent - merges CSV datasets and removes duplicates"
+authors = [{name = "Ryan Sikand", email ="ryan.sikand@uipath.com" }]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv>=1.2.1",
+    "uipath>=2.2.37",
+    "uipath-langchain>=0.0.106",
+]

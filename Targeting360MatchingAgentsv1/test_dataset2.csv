@@ -1,0 +1,11 @@
+person_name,vessel_id,vessel_name,port,date_observed,status,crew_size,last_maintenance
+John Smith,V001,Sea Breeze,New York,2024-01-17,Active,12,2024-01-10
+Jane Doe,V002,Ocean Star,Boston,2024-01-21,Active,8,2024-01-05
+David Lee,V007,Sunset Voyager,Portland,2024-02-20,Active,15,2024-02-01
+Bob Johnson,V003,Wind Runner,Miami,2024-02-02,Inactive,10,2024-01-20
+Alice Williams,V004,Blue Horizon,Seattle,2024-02-11,Active,6,2024-02-05
+Emma Davis,V008,Morning Star,Charleston,2024-03-05,Active,9,2024-02-28
+
+
+
+
