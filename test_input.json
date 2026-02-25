@@ -1,0 +1,13 @@
+{
+  "dataset1": "person_name,vessel_id,vessel_name,port,date_observed,status\nJohn Smith,V001,Sea Breeze,New York,2024-01-15,Active\nJane Doe,V002,Ocean Star,Boston,2024-01-20,Active\nBob Johnson,V003,Wind Runner,Miami,2024-02-01,Inactive\nAlice Williams,V004,Blue Horizon,Seattle,2024-02-10,Active\nCharlie Brown,V005,Storm Chaser,Los Angeles,2024-02-15,Active\nJohn Smith,V001,Sea Breeze,New York,2024-01-16,Active\nFrank Miller,V006,Thunder Bay,San Francisco,2024-03-01,Active",
+  "dataset2": "person_name,vessel_id,vessel_name,port,date_observed,status,crew_size,last_maintenance\nJohn Smith,V001,Sea Breeze,New York,2024-01-17,Active,12,2024-01-10\nJane Doe,V002,Ocean Star,Boston,2024-01-21,Active,8,2024-01-05\nDavid Lee,V007,Sunset Voyager,Portland,2024-02-20,Active,15,2024-02-01\nBob Johnson,V003,Wind Runner,Miami,2024-02-02,Inactive,10,2024-01-20\nAlice Williams,V004,Blue Horizon,Seattle,2024-02-11,Active,6,2024-02-05\nEmma Davis,V008,Morning Star,Charleston,2024-03-05,Active,9,2024-02-28",
+  "key_fields": ["person_name", "vessel_id"]
+}
+
+
+
+
+
+
+
+

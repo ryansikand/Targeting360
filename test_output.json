@@ -1,0 +1,87 @@
+{
+  "merged_dataset": [
+    {
+      "person_name": "John Smith",
+      "vessel_id": "V001",
+      "vessel_name": "Sea Breeze",
+      "port": "New York",
+      "date_observed": "2024-01-15",
+      "status": "Active",
+      "crew_size": "12",
+      "last_maintenance": "2024-01-10"
+    },
+    {
+      "person_name": "Jane Doe",
+      "vessel_id": "V002",
+      "vessel_name": "Ocean Star",
+      "port": "Boston",
+      "date_observed": "2024-01-20",
+      "status": "Active",
+      "crew_size": "8",
+      "last_maintenance": "2024-01-05"
+    },
+    {
+      "person_name": "Bob Johnson",
+      "vessel_id": "V003",
+      "vessel_name": "Wind Runner",
+      "port": "Miami",
+      "date_observed": "2024-02-01",
+      "status": "Inactive",
+      "crew_size": "10",
+      "last_maintenance": "2024-01-20"
+    },
+    {
+      "person_name": "Alice Williams",
+      "vessel_id": "V004",
+      "vessel_name": "Blue Horizon",
+      "port": "Seattle",
+      "date_observed": "2024-02-10",
+      "status": "Active",
+      "crew_size": "6",
+      "last_maintenance": "2024-02-05"
+    },
+    {
+      "person_name": "Charlie Brown",
+      "vessel_id": "V005",
+      "vessel_name": "Storm Chaser",
+      "port": "Los Angeles",
+      "date_observed": "2024-02-15",
+      "status": "Active"
+    },
+    {
+      "person_name": "Frank Miller",
+      "vessel_id": "V006",
+      "vessel_name": "Thunder Bay",
+      "port": "San Francisco",
+      "date_observed": "2024-03-01",
+      "status": "Active"
+    },
+    {
+      "person_name": "David Lee",
+      "vessel_id": "V007",
+      "vessel_name": "Sunset Voyager",
+      "port": "Portland",
+      "date_observed": "2024-02-20",
+      "status": "Active",
+      "crew_size": "15",
+      "last_maintenance": "2024-02-01"
+    },
+    {
+      "person_name": "Emma Davis",
+      "vessel_id": "V008",
+      "vessel_name": "Morning Star",
+      "port": "Charleston",
+      "date_observed": "2024-03-05",
+      "status": "Active",
+      "crew_size": "9",
+      "last_maintenance": "2024-02-28"
+    }
+  ],
+  "statistics": {
+    "dataset1_count": 7,
+    "dataset2_count": 6,
+    "merged_count": 8,
+    "duplicates_removed": 5
+  },
+  "deduplication_explanation": "Merged 7 records from dataset1 and 6 records from dataset2. Identified 5 duplicate record(s) based on key fields: person_name, vessel_id. Final merged dataset contains 8 unique records. Duplicate records were merged, preserving all unique information from both datasets."
+}

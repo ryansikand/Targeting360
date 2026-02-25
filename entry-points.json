@@ -1,0 +1,81 @@
+{
+    "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+    "$id": "entry-points.json",
+    "entryPoints": [
+        {
+            "filePath": "agent",
+            "uniqueId": "36ab5329-169d-45db-97a8-45ae3ffdb71f",
+            "type": "agent",
+            "input": {
+                "type": "object",
+                "properties": {
+                    "dataset1": {
+                        "type": ["string", "array"],
+                        "title": "Dataset 1",
+                        "description": "First CSV dataset (vessel/person information) as CSV string or parsed array"
+                    },
+                    "dataset2": {
+                        "type": ["string", "array"],
+                        "title": "Dataset 2",
+                        "description": "Second CSV dataset (vessel/person information) as CSV string or parsed array"
+                    },
+                    "key_fields": {
+                        "type": "array",
+                        "title": "Key Fields",
+                        "description": "Optional: List of field names to use for deduplication (e.g., ['person_name', 'vessel_id'])",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "required": [
+                    "dataset1",
+                    "dataset2"
+                ]
+            },
+            "output": {
+                "type": "object",
+                "properties": {
+                    "merged_dataset": {
+                        "type": "array",
+                        "title": "Merged Dataset",
+                        "description": "Merged and deduplicated records",
+                        "items": {
+                            "type": "object",
+                            "additionalProperties": true
+                        }
+                    },
+                    "statistics": {
+                        "type": "object",
+                        "title": "Statistics",
+                        "description": "Processing statistics",
+                        "properties": {
+                            "dataset1_count": {
+                                "type": "integer"
+                            },
+                            "dataset2_count": {
+                                "type": "integer"
+                            },
+                            "merged_count": {
+                                "type": "integer"
+                            },
+                            "duplicates_removed": {
+                                "type": "integer"
+                            }
+                        }
+                    },
+                    "deduplication_explanation": {
+                        "type": "string",
+                        "title": "Deduplication Explanation",
+                        "description": "Human-readable explanation of the deduplication process"
+                    },
+                    "error": {
+                        "type": "string",
+                        "title": "Error"
+                    }
+                },
+                "required": []
+            }
+        }
+    ]
+}
